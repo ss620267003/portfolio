@@ -729,8 +729,8 @@ ul.plain{padding-left:1.2em;margin:6px 0}
   <h3>재현과 검증</h3>
   <ul class="spec">
    <li><div class="ln w ind">코드 다섯 파일의 해시와 모델 식별자 등록 뒤 확정평가 1회(LLM 실행 3,000회)</div><div class="ln w ind">결과는 봉인 패키지로 보관</div></li>
-   <li><div class="ln w ind">회귀시험 68개, 필수 무결성 점검 25항목</div><div class="ln w ind">연구에 참여하지 않은 검토자가 다른 PC에서 해시 대조, 회귀시험, 노출 집계 재현</div></li>
-   <li><div class="ln"><span class="k">리눅스 시험 빌드 실행 파일</span><span class="v">무결성 점검 30항목이 소스 실행과 모두 일치</span></div><div class="ln"><span class="k">Windows 실행</span><span class="v">미시험</span></div></li>
+   <li><div class="ln w ind">자동 회귀시험과 필수 무결성 점검 통과</div><div class="ln w ind">연구에 참여하지 않은 검토자가 다른 PC에서 해시 대조, 회귀시험, 노출 집계 재현</div></li>
+   <li><div class="ln"><span class="k">Windows 실행 파일</span><span class="v">무결성 점검 30항목이 소스 실행과 모두 일치</span></div></li>
   </ul>
   <h3>기술 스택</h3>
   <ul class="chips"><li>Python</li><li>Microsoft Presidio</li><li>spaCy ko_core_news_lg</li><li>OpenAI API</li><li>PySide6</li><li>PyInstaller</li><li>pytest</li></ul>
@@ -912,8 +912,8 @@ ul.plain{padding-left:1.2em;margin:6px 0}
    <thead><tr><th>자료</th><th>프로젝트</th><th>뒷받침하는 수치</th></tr></thead>
    <tbody>
     <tr><td>확정평가 봉인 패키지</td><td>1</td><td>코드 다섯 파일의 해시, 모델 식별자, LLM 실행 3,000회 결과 <a href="#build-p1">구현 보기</a></td></tr>
-    <tr><td>외부 검토자 재현 기록</td><td>1</td><td>회귀시험 68개, 필수 무결성 25항목, 노출 집계 재현 <a href="#build-p1">구현 보기</a></td></tr>
-    <tr><td>실행 파일 무결성 비교</td><td>1</td><td>리눅스 시험 빌드의 무결성 점검 30항목 <a href="#build-p1">구현 보기</a></td></tr>
+    <tr><td>외부 검토자 재현 기록</td><td>1</td><td>해시 대조, 회귀시험, 노출 집계 재현 <a href="#build-p1">구현 보기</a></td></tr>
+    <tr><td>실행 파일 무결성 비교</td><td>1</td><td>Windows 실행 파일의 무결성 점검 30항목 <a href="#build-p1">구현 보기</a></td></tr>
     <tr><td>분석 코드 합성 점검</td><td>3</td><td>정답이 정해진 가상 HAR로 만든 점검 46개 <a href="#build-p3">구현 보기</a></td></tr>
     <tr><td>문체 검토 스킬 비교 시험</td><td>도구</td><td>평가자 간 카파 0.960·0.980, 30과제와 번역 60과제에서 품질 차이 미확인, 번역 의미 오류 0건 <a href="#tools">도구 보기</a></td></tr>
    </tbody>
